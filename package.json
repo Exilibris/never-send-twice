@@ -1,0 +1,27 @@
+{
+  "name": "never-send-twice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An MCP server that sends at most one letter per message, survives kill -9, and says \"unknown\" when it cannot tell.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "start": "node src/server.ts",
+    "resolve": "node src/resolve.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
